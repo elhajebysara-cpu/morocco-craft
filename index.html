@@ -1,0 +1,284 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Morocco Craft</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <header>
+
+    <nav class="navbar">
+
+      <div class="logo-box">
+
+        <img src="images/logo.png" class="logo">
+
+        <h2>Morocco Craft</h2>
+
+      </div>
+
+      <ul class="nav-links">
+
+        <li><a href="#">Accueil</a></li>
+        <li><a href="#products">Produits</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+      <div class="menu-btn" id="menu-btn">
+        ☰
+      </div>
+
+    </nav>
+
+  </header>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content reveal">
+
+      <h1>
+        Artisanat Marocain Moderne
+      </h1>
+
+      <p>
+        Tapis, poterie et zellij authentiques du Maroc
+      </p>
+
+      <a href="#products" class="btn">
+        Découvrir
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- PRODUCTS -->
+
+  <section class="products reveal" id="products">
+
+    <h2>Nos Produits</h2>
+
+    <div class="cards">
+
+      <!-- TAPIS -->
+
+      <div class="card">
+
+        <img src="images/tapis.jpg">
+
+        <div class="card-content">
+
+          <h3>Tapis Marocain</h3>
+
+          <p>
+            Tapis traditionnels faits à la main.
+          </p>
+
+          <button class="buy-btn">
+            Commander
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- POTERIE -->
+
+      <div class="card">
+
+        <img src="images/poterie.jpg">
+
+        <div class="card-content">
+
+          <h3>Poterie</h3>
+
+          <p>
+            Artisanat marocain élégant et authentique.
+          </p>
+
+          <button class="buy-btn">
+            Commander
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- ZELLIJ -->
+
+      <div class="card">
+
+        <img src="images/zellij.jpg">
+
+        <div class="card-content">
+
+          <h3>Zellij</h3>
+
+          <p>
+            Motifs géométriques marocains uniques.
+          </p>
+
+          <button class="buy-btn">
+            Commander
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+
+  <section class="gallery reveal" id="gallery">
+
+    <h2>Galerie</h2>
+
+    <div class="gallery-container">
+
+      <img src="images/gallery1.jpg">
+      <img src="images/gallery2.jpg">
+      <img src="images/gallery3.jpg">
+      <img src="images/gallery4.jpg">
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="about reveal" id="about">
+
+    <div class="about-box">
+
+      <h2>Notre Histoire</h2>
+
+      <p>
+
+        Morocco Craft représente l’élégance de l’artisanat marocain moderne.
+        Nous travaillons avec des artisans passionnés pour créer des produits
+        uniques inspirés du patrimoine marocain.
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact reveal" id="contact">
+
+    <h2>Contact & Commande</h2>
+
+    <div class="contact-container">
+
+      <div class="contact-box">
+
+        <h3>Téléphone</h3>
+
+        <p>0780078646</p>
+
+      </div>
+
+      <div class="contact-box">
+
+        <h3>Email</h3>
+
+        <p>lhpapleyassine@gmail.com</p>
+
+      </div>
+
+      <div class="contact-box">
+
+        <h3>Commande</h3>
+
+        <a href="https://wa.me/212780078646" target="_blank" class="order-btn">
+
+          Commander Maintenant
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ORDER POPUP -->
+
+  <div class="popup" id="popup">
+
+    <div class="popup-content">
+
+      <span class="close-btn" id="close-btn">
+        ×
+      </span>
+
+      <h2>Passer Une Commande</h2>
+
+      <form id="order-form">
+
+        <input type="text" placeholder="Votre Nom" required>
+
+        <input type="email" placeholder="Votre Email" required>
+
+        <input type="text" placeholder="Produit" required>
+
+        <textarea placeholder="Votre Message"></textarea>
+
+        <button type="submit">
+          Confirmer
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h3>Morocco Craft</h3>
+
+    <p>
+      © 2026 Tous droits réservés
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
